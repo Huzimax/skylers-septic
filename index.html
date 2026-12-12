@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Skyler's Septic Service &amp; Underground Utilities | Sample website</title>
+<meta name="description" content="One crew for the pipes and tanks under your property, from pump-outs to brand new systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Barlow:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#0E2238;--accent:#0B5FB5;--on:#FFFFFF;--sky:#D5E9F9;--soil:#86603C;--deep:#14304C;--head:'Barlow Semi Condensed',Arial,sans-serif;--body:'Barlow',Arial,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sample{background:var(--ink);color:#fff;font-size:.875rem;padding:8px var(--pad);text-align:center}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.hero{background:var(--sky)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;}
+header.wrap{padding-top:22px;padding-bottom:22px}
+.brand{font-family:var(--head);font-weight:700;font-size:1.25rem;line-height:1.15;text-decoration:none;max-width:17em}
+nav{display:flex;gap:26px;align-items:center}
+nav a{text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);font:700 1.125rem/1.2 var(--body);padding:16px 24px;border:0;border-radius:6px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(.92)}
+nav .btn{font-size:1rem;padding:12px 18px;font-weight:700}
+nav .btn:hover{text-decoration:none}
+.intro{padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(20px,3vw,36px)}
+h1{font-size:clamp(2.3rem,5.6vw,4.25rem);max-width:15em;letter-spacing:-.015em}
+.intro p{font-size:1.2rem;max-width:36em;margin-top:18px}
+.act{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+.act .alt{font-weight:600;text-underline-offset:4px}
+.scene{overflow:hidden;line-height:0}
+.scene svg{width:100%;height:auto;display:block}
+.scene text{font:600 19px var(--body)}
+.services{position:relative;margin-top:-2px;background:var(--deep);color:#fff;padding:clamp(48px,7vw,88px) 0}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.rows{margin:34px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.rows div{border-top:1px solid rgba(255,255,255,.35);padding:22px 0 28px}
+.rows dt{font-family:var(--head);font-weight:700;font-size:1.375rem;line-height:1.2}
+.rows dd{margin:8px 0 0;max-width:34em}
+.help{padding:clamp(48px,7vw,88px) 0}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start}
+.split>div>p{margin-top:16px;max-width:32em}
+.help ul,.help ol{margin:0;padding:0 0 0 1.3em;font-size:1.15rem}
+.help li{padding:0 0 18px 8px}
+.help li::marker{font-weight:700}
+.about{background:var(--sky);padding:clamp(48px,7vw,88px) 0}
+.towns{list-style:none;margin:0;padding:0;font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35}
+.contact{padding:clamp(48px,7vw,88px) 0}
+.big{display:inline-block;font-family:var(--head);font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin-top:18px;text-decoration-thickness:3px;text-underline-offset:6px;white-space:nowrap}
+address{font-style:normal;margin-top:20px}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:400 1.0625rem/1.4 var(--body);color:var(--ink);padding:13px 14px;border:1.5px solid #7d868d;border-radius:6px;background:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-self:start}
+#sent{font-weight:600;min-height:1.6em}
+footer{background:var(--ink);color:#fff;padding:32px 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.bar{display:none}
+@media(max-width:780px){
+ nav a:not(.btn){display:none}
+ header.wrap{padding-top:18px;padding-bottom:10px}
+ .scene .wide{display:none}
+ .brand{font-size:1.1rem}
+ .scene svg{width:800px;margin-left:calc(50vw - 390px)}
+ .rows,.split{grid-template-columns:1fr}
+ nav .btn{display:none}
+ .bar{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #cfd5d9;z-index:2}
+ .bar .btn{display:block;text-align:center}
+ footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sample">Sample website for Skyler's Septic Service &amp; Underground Utilities. Not a live site. Details to be confirmed by the owner.</div>
+<div class="hero" id="top">
+ <header class="wrap">
+  <a class="brand" href="#top">Skyler's Septic Service &amp; Underground Utilities</a>
+  <nav><a href="#services">Services</a><a href="#area">Service area</a><a href="#contact">Contact</a><a class="btn" href="tel:+19313162998">Call (931) 316-2998</a></nav>
+ </header>
+ <div class="wrap intro">
+  <h1>Septic, water lines and digging in Sparta</h1>
+  <p>One crew for the pipes and tanks under your property, from pump-outs to brand new systems.</p>
+  <div class="act"><a class="btn" href="tel:+19313162998">Call (931) 316-2998</a><a class="alt" href="https://www.facebook.com/skylerssepticservice/">Message us on Facebook</a></div>
+ </div>
+ <div class="scene"><svg viewBox="0 0 1200 400" role="img" aria-label="Cutaway drawing of a house, its septic tank being pumped by a truck, and the drain field">
+<rect y="160" width="1200" height="240" fill="var(--soil)"/><path d="M0 330Q300 306 600 328T1200 322V400H0Z" fill="var(--deep)"/><rect y="156" width="1200" height="9" fill="#5f8a3c"/>
+<path d="M120 156V74H300V156Z" fill="#fff"/><path d="M100 78 210 12 320 78Z" fill="var(--ink)"/><rect x="194" y="104" width="34" height="52" fill="var(--accent)"/><rect x="140" y="94" width="34" height="28" fill="var(--sky)" stroke="var(--ink)" stroke-width="3"/><rect x="248" y="94" width="34" height="28" fill="var(--sky)" stroke="var(--ink)" stroke-width="3"/>
+<path d="M270 160V232H440" fill="none" stroke="#f3f3ef" stroke-width="13" stroke-linejoin="round"/>
+<rect x="436" y="206" width="270" height="138" rx="8" fill="#d9dad6"/><rect x="448" y="218" width="246" height="114" fill="#fff"/><rect x="448" y="232" width="246" height="20" fill="#c9a45c"/><rect x="448" y="252" width="246" height="48" fill="#a9cbd8"/><rect x="448" y="300" width="246" height="32" fill="#54402f"/>
+<g fill="#1d2730"><text x="462" y="283">Water</text></g><text x="462" y="323" fill="#fff">Sludge</text>
+<rect x="548" y="160" width="48" height="50" fill="#d9dad6"/>
+<path d="M572 290V128Q572 104 596 104H640" fill="none" stroke="#20262b" stroke-width="10"/>
+<path d="M706 240H800V262H1120" fill="none" stroke="#f3f3ef" stroke-width="11" stroke-linejoin="round"/>
+<g stroke="#a9cbd8" stroke-width="5" stroke-linecap="round"><path d="M840 276v14M890 276v22M940 276v14M990 276v22M1040 276v14M1090 276v22"/></g>
+<text class="wide" x="840" y="240" fill="#fff">Drain field</text>
+<rect x="640" y="66" width="190" height="66" rx="33" fill="var(--accent)"/><path d="M690 66v66M780 66v66" stroke="var(--ink)" stroke-width="4" opacity=".45"/><rect x="636" y="130" width="280" height="12" fill="var(--ink)"/><path d="M842 130V72H888L916 102V130Z" fill="#fff" stroke="var(--ink)" stroke-width="5" stroke-linejoin="round"/><path d="M862 84H884L900 102H862Z" fill="var(--sky)"/>
+<g fill="#20262b"><circle cx="684" cy="142" r="17"/><circle cx="728" cy="142" r="17"/><circle cx="880" cy="142" r="17"/></g><g fill="#d9dad6"><circle cx="684" cy="142" r="6"/><circle cx="728" cy="142" r="6"/><circle cx="880" cy="142" r="6"/></g>
+</svg>
+</div>
+</div>
+<main>
+<section class="services" id="services"><div class="wrap">
+ <h2>What we do</h2>
+ <dl class="rows"><div><dt>Septic tank pumping</dt><dd>Routine pump-outs and help when a tank is full.</dd></div><div><dt>New septic systems</dt><dd>Installed from the first dig to the final cover.</dd></div><div><dt>Water lines</dt><dd>New lines run and old ones replaced.</dd></div><div><dt>Underground utilities</dt><dd>Trenching and small excavation work.</dd></div><div><dt>Footers</dt><dd>Dug and poured, ready to build on.</dd></div></dl>
+</div></section>
+<section class="help"><div class="wrap split"><div><h2>Signs your tank needs attention</h2><p>Most household tanks need pumping every three to five years. Call sooner if you notice any of these.</p></div><ul><li>Sinks, tubs and toilets are all draining slowly.</li><li>You can smell sewage indoors or out in the yard.</li><li>The grass over the drain field is soggy or much greener than the rest.</li><li>You can't remember the last time the tank was pumped.</li></ul></div></section>
+<section class="about" id="area"><div class="wrap split">
+ <div><h2>Based in Sparta</h2><p>We work in Sparta and the area around it. Call to check whether we can get to you.</p></div>
+ <ul class="towns"><li>Sparta</li><li>White County</li><li>Nearby areas</li></ul>
+</div></section>
+<section class="contact" id="contact"><div class="wrap split">
+ <div><h2>Tell us about the job</h2><a class="big" href="tel:+19313162998">(931) 316-2998</a><address>114 Swindell St<br>Sparta, TN 38583</address></div>
+ <form id="f">
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+  <label>What do you need?<select name="need"><option>Septic tank pumping</option><option>New septic systems</option><option>Water lines</option><option>Underground utilities</option><option>Footers</option><option>Something else</option></select></label>
+  <label>Anything we should know?<textarea name="note"></textarea></label>
+  <button class="btn">Request a call back</button>
+  <p id="sent" role="status"></p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Skyler's Septic Service &amp; Underground Utilities</span><a href="https://www.facebook.com/skylerssepticservice/">Facebook</a><a href="tel:+19313162998">(931) 316-2998</a></div></footer>
+<div class="bar"><a class="btn" href="tel:+19313162998">Call (931) 316-2998</a></div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='This is a sample, so nothing was sent. On the finished site, this request would go to the owner.'});
+</script>
+</body>
+</html>
